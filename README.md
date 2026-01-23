@@ -24,10 +24,5 @@ python flask_ecommerce_novalidate.py
 ```
 
 - Open http://127.0.0.1:5000/
-- Register an account, then visit:
-  ```
-  http://127.0.0.1:5000/dev/make_admin/<your_email>
-  ```
-  to promote it to admin.
 - Use the navigation to access **Admin (Products)** and **Categories (Manage/Search)**.
 
